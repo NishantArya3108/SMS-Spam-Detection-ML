@@ -1,0 +1,13 @@
+{
+  "project": "SMS Spam Detection Using Classical Machine Learning",
+  "dataset": "UCI SMS Spam Collection",
+  "dataset_rows_after_deduplication": 5160,
+  "train_rows": 4128,
+  "test_rows": 1032,
+  "spam_count": 642,
+  "ham_count": 4518,
+  "best_model": "Linear SVM | TF-IDF 1-1",
+  "positive_class": "spam",
+  "random_state": 42,
+  "test_size": 0.2
+}
